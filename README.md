@@ -88,6 +88,24 @@
 
 ---
 
+## 📸 Project Spotlight: Footcap Store
+
+<p align="center">
+  <a href="https://github.com/KoriviYaswanth2005/Foot-Cap-Store-Web"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/footcap/01-hero.png" width="48%"/>
+  <img src="screenshots/footcap/02-categories.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/footcap/03-products.png" width="48%"/>
+  <img src="screenshots/footcap/04-promos.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
