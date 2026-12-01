@@ -208,6 +208,28 @@
 
 ---
 
+## 📸 Project Spotlight: DCL Student Workshop
+
+<p align="center">
+  <a href="https://github.com/KoriviYaswanth2005/Student-Workshop-yaswanthinfotech"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/student-workshop/01-form-top.png" width="48%"/>
+  <img src="screenshots/student-workshop/02-skills-gender.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/student-workshop/03-submit.png" width="48%"/>
+  <img src="screenshots/student-workshop/04-confirmation.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/student-workshop/05-next-steps.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
