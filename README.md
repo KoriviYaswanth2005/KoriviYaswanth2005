@@ -20,7 +20,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=About%20Me&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 👨‍💻 About Me
 
 - 🎯 Building responsive, animated frontend projects and e-commerce clones
 - 🚀 Founder & CEO of **Yaswanth Infotech**: courses, ebooks and digital-skills resources
@@ -29,7 +29,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Roles&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 🧭 Roles
 
 <p align="center">
   <img src="https://img.shields.io/badge/Full_Stack_Developer-00C7B7?style=for-the-badge"/>
@@ -45,7 +45,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Why%20Hire%20Me&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 🌟 Why Hire Me
 
 - 🏢 Led a campus ambassador team at Rowwit Software Technology and promoted the company on campus
 - 🛒 Built multiple e-commerce front-ends, including Amazon-inspired and Meesho-style storefronts with animations
@@ -55,7 +55,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Experience&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 💼 Experience
 
 **Junior Web Developer Intern — Dizbloom Technologies** · *Bangalore* · Jul 2025 – Jan 2026
 - Developed and maintained web applications using HTML, CSS, JavaScript and Bootstrap
@@ -71,7 +71,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Featured%20Projects&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 🛠️ Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -90,7 +90,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20Footcap%20Store&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📸 Project Spotlight: Footcap Store
 
 <p align="center">
   <a href="https://github.com/KoriviYaswanth2005/Foot-Cap-Store-Web"><b>View the code on GitHub →</b></a>
@@ -108,7 +108,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20Amazon-Inspired%20Store%20%28Amazonia%29&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📸 Project Spotlight: Amazon-Inspired Store (Amazonia)
 
 <p align="center">
   <a href="https://github.com/KoriviYaswanth2005/Amazon_Inspired_store"><b>View the code on GitHub →</b></a>
@@ -125,7 +125,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20Quick%20Ride%20%28Rapido%29&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📸 Project Spotlight: Quick Ride (Rapido)
 
 <p align="center">
   <a href="https://github.com/KoriviYaswanth2005/Quick_Ride-Rapido-yaswanthinfotech"><b>View the code on GitHub →</b></a>
@@ -147,7 +147,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20ShopKart&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📸 Project Spotlight: ShopKart
 
 <p align="center">
   <a href="https://github.com/KoriviYaswanth2005/Shopkart"><b>View the code on GitHub →</b></a>
@@ -165,7 +165,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20Pharmasleek&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📸 Project Spotlight: Pharmasleek
 
 <p align="center">
   <a href="https://github.com/KoriviYaswanth2005/Pharmasleek"><b>View the code on GitHub →</b></a>
@@ -182,7 +182,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20Meesho%20Clone&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📸 Project Spotlight: Meesho Clone
 
 <p align="center">
   <a href="https://github.com/KoriviYaswanth2005/Meesho-Clone"><b>View the code on GitHub →</b></a>
@@ -210,7 +210,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20DCL%20Student%20Workshop&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📸 Project Spotlight: DCL Student Workshop
 
 <p align="center">
   <a href="https://github.com/KoriviYaswanth2005/Student-Workshop-yaswanthinfotech"><b>View the code on GitHub →</b></a>
@@ -232,7 +232,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Project%20Spotlight%3A%20Wedding%20Invitation%20%28Bhargav%20Ram%20%26%20Seetha%29&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 💌 Project Spotlight: Wedding Invitation (Bhargav Ram & Seetha)
 
 <p align="center">
   <a href="https://bhatyala-wedding-bhargav-seetha.netlify.app/"><b>🔗 Live demo →</b></a> &nbsp;|&nbsp;
@@ -256,7 +256,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Certifications%20%26%20Achievements&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
 - 🐍 Python for Data Science — IBM
@@ -268,7 +268,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Tech%20Stack&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 💻 Tech Stack
 
 **Languages:** ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
@@ -282,7 +282,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=GitHub%20Stats&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="180" alt="Korivi's GitHub stats" src="https://github-readme-stats.shion.dev/api?username=KoriviYaswanth2005&show_icons=true&theme=tokyonight&hide_border=true&count_private=false&include_all_commits=false"/>
@@ -293,7 +293,7 @@
   <img alt="Streak" src="https://streak-stats.demolab.com/?user=KoriviYaswanth2005&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=GitHub%20Trophies&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 🏆 GitHub Trophies
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=KoriviYaswanth2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8"/>
@@ -301,7 +301,7 @@
 
 ---
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0f1a,100:1a1b27&height=56&text=Let%27s%20Connect&fontSize=24&fontColor=7aa2f7&stroke=7aa2f7&strokeWidth=1&fontAlignY=62&width=100%25"/></p>
+## 📫 Let's Connect
 
 <p align="center">
   <b>Let's build something together!</b><br/>
