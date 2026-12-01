@@ -106,6 +106,23 @@
 
 ---
 
+## 📸 Project Spotlight: Amazon-Inspired Store (Amazonia)
+
+<p align="center">
+  <a href="https://github.com/KoriviYaswanth2005/Amazon_Inspired_store"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/amazon-inspired/01-home.png" width="48%"/>
+  <img src="screenshots/amazon-inspired/02-deals.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/amazon-inspired/03-account.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
