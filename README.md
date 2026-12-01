@@ -80,5 +80,9 @@
 </p>
 
 <p align="center">
+  email : <a href="mailto:koriviyaswanth2005@gmail.com">koriviyaswanth2005@gmail.com</a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=KoriviYaswanth2005&label=Profile+views&color=00C7B7&style=flat-square"/>
 </p>
