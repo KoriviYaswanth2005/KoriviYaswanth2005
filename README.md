@@ -43,6 +43,16 @@
 
 ---
 
+## 🌟 Why Hire Me
+
+- 🏢 Led a campus ambassador team at Rowwit Software Technology and promoted the company on campus
+- 🛒 Built multiple e-commerce front-ends, including Amazon-inspired and Meesho-style storefronts with animations
+- 💼 Completed two industry internships in web development (Rowwit and Dizbloom Technologies)
+- 🏅 Certified in Python, SQL, Industry 4.0 and web development, with a Rowwit performance award
+- 🚀 Founder & CEO of Yaswanth Infotech, creating digital-skills courses and resources
+
+---
+
 ## 💼 Experience
 
 **Junior Web Developer Intern — Dizbloom Technologies** · *Bangalore* · Jul 2025 – Jan 2026
@@ -107,18 +117,18 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" alt="Korivi's GitHub stats" src="https://github-readme-stats.shion.dev/api?username=KoriviYaswanth2005&show_icons=true&theme=radical&hide_border=true&count_private=false&include_all_commits=false"/>
-  <img height="180" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=KoriviYaswanth2005&layout=compact&theme=radical&hide_border=true"/>
+  <img height="180" alt="Korivi's GitHub stats" src="https://github-readme-stats.shion.dev/api?username=KoriviYaswanth2005&show_icons=true&theme=tokyonight&hide_border=true&count_private=false&include_all_commits=false"/>
+  <img height="180" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=KoriviYaswanth2005&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-  <img alt="Streak" src="https://streak-stats.demolab.com/?user=KoriviYaswanth2005&theme=radical&hide_border=true"/>
+  <img alt="Streak" src="https://streak-stats.demolab.com/?user=KoriviYaswanth2005&theme=tokyonight&hide_border=true"/>
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KoriviYaswanth2005&theme=radical&no-frame=true&no-bg=true&margin-w=8"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=KoriviYaswanth2005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8"/>
 </p>
 
 ---
