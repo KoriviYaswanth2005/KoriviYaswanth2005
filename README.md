@@ -136,6 +136,11 @@
 ## 📫 Let's Connect
 
 <p align="center">
+  <b>Let's build something together!</b><br/>
+  <a href="https://wa.me/918125807927?text=Hi%20Korivi%2C%20I%27d%20like%20to%20discuss%20a%20project"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/KoriviYaswanth"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="https://x.com/koriviyaswanth2005"><img src="https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white"/></a>
   <a href="https://www.youtube.com/@koriviyaswanth20005"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white"/></a>
