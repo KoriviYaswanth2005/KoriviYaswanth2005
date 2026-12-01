@@ -163,6 +163,23 @@
 
 ---
 
+## 📸 Project Spotlight: Pharmasleek
+
+<p align="center">
+  <a href="https://github.com/KoriviYaswanth2005/Pharmasleek"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/pharmasleek/01-hero.png" width="48%"/>
+  <img src="screenshots/pharmasleek/02-services.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/pharmasleek/03-offers.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
