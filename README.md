@@ -5,7 +5,7 @@
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Korivi+Yaswanth+%F0%9F%91%8B;Full+Stack+Developer+%7C+Frontend+Developer;AI+Developer+%7C+Python+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React+%7C+Django;Founder+%26+CEO+%40+Yaswanth+Infotech)
 
 <p>
-  <a href="https://www.linkedin.com/in/KoriviYaswanth"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/korivi-yaswanth-55277a2b1"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://x.com/koriviyaswanth2005"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
   <a href="https://www.youtube.com/@koriviyaswanth20005"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <a href="https://www.instagram.com/yaswanthinfotech.in"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
