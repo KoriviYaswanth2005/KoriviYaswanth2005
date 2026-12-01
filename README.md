@@ -145,6 +145,24 @@
 
 ---
 
+## 📸 Project Spotlight: ShopKart
+
+<p align="center">
+  <a href="https://github.com/KoriviYaswanth2005/Shopkart"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/shopkart/01-home.png" width="48%"/>
+  <img src="screenshots/shopkart/04-search.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/shopkart/02-brands-footer.png" width="48%"/>
+  <img src="screenshots/shopkart/03-sign-in.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
