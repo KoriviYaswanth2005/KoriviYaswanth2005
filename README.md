@@ -23,8 +23,23 @@
 - 🎯 Building responsive, animated frontend projects and e-commerce clones
 - 🚀 Founder & CEO of **Yaswanth Infotech**: courses, ebooks and digital-skills resources
 - 🎓 B.Tech in Electronics & Communication Engineering, Siddhartha Institute of Engineering & Technology (2022–2026)
-- 🧭 Roles: Full Stack Developer · Frontend Developer · AI Developer · Python Developer
 - 🌱 Currently learning: full-stack web apps with Django, Firebase, Supabase and React
+
+---
+
+## 🧭 Roles
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Full_Stack_Developer-00C7B7?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Frontend_Developer-E34F26?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Developer-FF6F00?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Python_Developer-3776AB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Django_Developer-092E20?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/React_Developer-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/JavaScript_Developer-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+  <img src="https://img.shields.io/badge/HTML_%26_CSS_Developer-1572B6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Oracle_SQL_Developer-F80000?style=for-the-badge"/>
+</p>
 
 ---
 
