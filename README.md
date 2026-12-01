@@ -230,6 +230,30 @@
 
 ---
 
+## 💌 Project Spotlight: Wedding Invitation (Bhargav Ram & Seetha)
+
+<p align="center">
+  <a href="https://bhatyala-wedding-bhargav-seetha.netlify.app/"><b>🔗 Live demo →</b></a> &nbsp;|&nbsp;
+  <a href="https://github.com/KoriviYaswanth2005/Wedding_Invitation-Fully_Animated"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/wedding-invitation/01-hero.png" width="48%"/>
+  <img src="screenshots/wedding-invitation/02-our-story.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/wedding-invitation/03-couple.png" width="48%"/>
+  <img src="screenshots/wedding-invitation/04-events.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/wedding-invitation/05-rsvp.png" width="48%"/>
+  <img src="screenshots/wedding-invitation/06-blog.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
