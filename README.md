@@ -180,6 +180,34 @@
 
 ---
 
+## 📸 Project Spotlight: Meesho Clone
+
+<p align="center">
+  <a href="https://github.com/KoriviYaswanth2005/Meesho-Clone"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/meesho-clone/01-hero.png" width="48%"/>
+  <img src="screenshots/meesho-clone/02-brands.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/meesho-clone/03-gold-edit.png" width="48%"/>
+  <img src="screenshots/meesho-clone/04-quick-view.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/meesho-clone/05-products.png" width="48%"/>
+  <img src="screenshots/meesho-clone/06-categories.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/meesho-clone/07-mega-menu.png" width="48%"/>
+  <img src="screenshots/meesho-clone/08-search.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
