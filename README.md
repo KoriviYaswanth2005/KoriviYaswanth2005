@@ -123,6 +123,28 @@
 
 ---
 
+## 📸 Project Spotlight: Quick Ride (Rapido)
+
+<p align="center">
+  <a href="https://github.com/KoriviYaswanth2005/Quick_Ride-Rapido-yaswanthinfotech"><b>View the code on GitHub →</b></a>
+</p>
+
+<p align="center">
+  <img src="screenshots/rapido/01-home.png" width="48%"/>
+  <img src="screenshots/rapido/02-ride-types.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/rapido/03-product-tour.png" width="48%"/>
+  <img src="screenshots/rapido/05-booking.png" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/rapido/04-footer.png" width="48%"/>
+</p>
+
+---
+
 ## 🏅 Certifications & Achievements
 
 - 🏆 TCS-iON Digital
