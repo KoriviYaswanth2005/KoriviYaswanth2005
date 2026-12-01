@@ -1,6 +1,8 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C7B7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Korivi+Yaswanth+%F0%9F%91%8B;Full+Stack+Developer+%7C+Frontend+Developer;AI+Developer+%7C+Python+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React+%7C+Django;Founder+%26+CEO+%40+Yaswanth+Infotech)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&animation=fadeIn)
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi,+I'm+Korivi+Yaswanth+%F0%9F%91%8B;Full+Stack+Developer+%7C+Frontend+Developer;AI+Developer+%7C+Python+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+React+%7C+Django;Founder+%26+CEO+%40+Yaswanth+Infotech)
 
 <p>
   <a href="https://www.linkedin.com/in/KoriviYaswanth"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -318,5 +320,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=KoriviYaswanth2005&label=Profile+views&color=00C7B7&style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=KoriviYaswanth2005&label=Profile+views&color=7aa2f7&style=flat-square"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=120&section=footer"/>
 </p>
